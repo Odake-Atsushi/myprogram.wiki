@@ -1,3 +1,3 @@
 ## MyEnvironmentについて
 
-を参照。
+MyEnvironment/HowToUse.txtを参照。
